@@ -21,4 +21,8 @@ Ngei, Pawel. “Notes Towards a Solarpunk Game Design.” *Alxd - Solarpunk Hack
 
 *Solarpunk Futures TTRPG*. [https://www.thefuture.wtf](https://www.thefuture.wtf). Accessed 28 Mar. 2025.
 
+"Solarpunkification." *Itch.Io* [https://girldebord.itch.io/solarpunkification](https://girldebord.itch.io/solarpunkification). Accessed 7 Jan. 2026.
+
+*Terra Nil.* [https://www.terranil.com](https://www.terranil.com). Accessed 7 Jan. 2026.
+
 “Why We Fight - a Solarpunk Narrative TTRPG.” *BackerKit*, [https://www.backerkit.com/c/projects/stop-drop-roll-games-studio/why-we-fight-a-solarpunk-narrative-ttrpg](https://www.backerkit.com/c/projects/stop-drop-roll-games-studio/why-we-fight-a-solarpunk-narrative-ttrpg). Accessed 28 Mar. 2025.
